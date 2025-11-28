@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Rater - Rankings</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/modern-normalize.css" />
+    <link rel="stylesheet" href="css/styles.min.css" />
+  </head>
+  <body class="page-rankings">
+    <header class="header">
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <h1 class="header__title">
+              <a href="main.html" class="header__title-link">Media Rater</a>
+            </h1>
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="rankings.html"
+              class="header__nav-link"
+              data-section="rankings"
+              >Rankings</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="stats.html" class="header__nav-link" data-section="stats"
+              >Stats</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="planned.html"
+              class="header__nav-link"
+              data-section="planned"
+              >Planned</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="reviewed.html"
+              class="header__nav-link"
+              data-section="reviews"
+              >Reviews</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="tags.html" class="header__nav-link" data-section="tags"
+              >Tags</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link" data-section="logout"
+              >Logout</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <aside class="sidebar sidebar--left">
+        <div class="user-profile">
+          <h2 class="user-profile__name">Dmitry</h2>
+          <div class="user-profile__stats">
+            <p class="user-profile__rated-count">
+              <span
+                class="user-profile__rated-number"
+                aria-label="Number of items rated"
+                >0</span
+              >
+              &nbsp;items
+            </p>
+            <button
+              class="user-profile__add-button"
+              aria-label="Add new media item"
+            >
+              <img
+                src="assets/add-circle.svg"
+                alt=""
+                aria-hidden="true"
+                class="user-profile__add-icon"
+              />
+            </button>
+          </div>
+        </div>
+        <div class="filter-forms">
+          <form class="filter-forms__form" aria-label="Select category">
+            <div class="filter-forms__group">
+              <select
+                id="category-select"
+                class="filter-forms__select"
+                aria-label="Select category"
+              >
+                <option value="" disabled selected>Select category</option>
+                <option value="films">Films</option>
+                <option value="tv-shows">TV Shows</option>
+                <option value="videogames">Videogames</option>
+                <option value="books">Books</option>
+                <option value="sports">Sports Broadcasts</option>
+                <option value="albums">Musical Albums</option>
+                <option value="podcasts">Podcasts</option>
+              </select>
+            </div>
+          </form>
+          <form class="filter-forms__form" aria-label="Select ranking type">
+            <div class="filter-forms__group">
+              <select
+                id="ranking-type"
+                class="filter-forms__select"
+                aria-label="Select ranking type"
+              >
+                <option value="" disabled selected>Select ranking type</option>
+                <option value="best-rated">Best Rated</option>
+                <option value="worst-rated">Worst Rated</option>
+                <option value="most-recent">Most Recent</option>
+              </select>
+            </div>
+          </form>
+          <form class="filter-forms__form" aria-label="Select tags">
+            <div class="filter-forms__group">
+              <input
+                type="text"
+                id="tags-select"
+                class="filter-forms__input"
+                placeholder="Select tags"
+                aria-label="Select tags"
+                list="tags-list"
+              />
+              <datalist id="tags-list">
+                <option value="Sci-Fi"></option>
+                <option value="Drama"></option>
+                <option value="Comedy"></option>
+                <option value="Action"></option>
+                <option value="Thriller"></option>
+              </datalist>
+            </div>
+          </form>
+          <form class="filter-forms__form" aria-label="Custom date range">
+            <div class="filter-forms__group filter-forms__group--date">
+              <input
+                type="date"
+                id="date-start"
+                class="filter-forms__input"
+                placeholder="Start date"
+                aria-label="Start date"
+              />
+              <input
+                type="date"
+                id="date-end"
+                class="filter-forms__input"
+                placeholder="End date"
+                aria-label="End date"
+              />
+            </div>
+          </form>
+          <form class="filter-forms__form" aria-label="Custom rating range">
+            <div class="filter-forms__group filter-forms__group--range">
+              <input
+                type="number"
+                id="rating-min"
+                class="filter-forms__input"
+                placeholder="Min (0)"
+                aria-label="Minimum rating"
+                min="0"
+                max="100"
+              />
+              <input
+                type="number"
+                id="rating-max"
+                class="filter-forms__input"
+                placeholder="Max (100)"
+                aria-label="Maximum rating"
+                min="0"
+                max="100"
+              />
+            </div>
+          </form>
+          <div class="filter-forms__actions">
+            <button
+              type="submit"
+              class="filter-forms__button filter-forms__button--search"
+              aria-label="Search rankings"
+            >
+              Search
+            </button>
+            <button
+              type="reset"
+              class="filter-forms__button filter-forms__button--clear"
+              aria-label="Clear selection"
+            >
+              Clear Selection
+            </button>
+          </div>
+        </div>
+      </aside>
+      <section class="content">
+        <div class="ranking-message">
+          <p class="ranking-message__text">
+            Select a category to view rankings
+          </p>
+        </div>
+        <ol class="ranking-list"></ol>
+      </section>
+      <aside class="sidebar sidebar--right">
+        <h2 class="sidebar__title">Ranking Distribution</h2>
+        <div class="distribution">
+          <div class="distribution__bar">
+            <label class="distribution__label" for="high-range"
+              >Rated 70-100: 1 film</label
+            >
+            <div class="distribution__progress-wrapper">
+              <progress
+                id="high-range"
+                class="distribution__progress distribution__progress--high"
+                value="1"
+                max="10"
+              ></progress>
+            </div>
+          </div>
+          <div class="distribution__bar">
+            <label class="distribution__label" for="mid-range"
+              >Rated 40-69: 1 film</label
+            >
+            <div class="distribution__progress-wrapper">
+              <progress
+                id="mid-range"
+                class="distribution__progress distribution__progress--mid"
+                value="1"
+                max="10"
+              ></progress>
+            </div>
+          </div>
+          <div class="distribution__bar">
+            <label class="distribution__label" for="low-range"
+              >Rated 0-39: 1 film</label
+            >
+            <div class="distribution__progress-wrapper">
+              <progress
+                id="low-range"
+                class="distribution__progress distribution__progress--low"
+                value="1"
+                max="10"
+              ></progress>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+    <footer class="footer">
+      <a href="#" class="footer__about" data-modal="about">About</a>
+      <p class="footer__copyright">© 2025 All rights reserved</p>
+      <ul class="footer__nav-list">
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" data-modal="settings"
+            >Settings</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" data-modal="feedback"
+            >Feedback</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" data-modal="support">Support</a>
+        </li>
+      </ul>
+    </footer>
+    <script src="script-rankings.js"></script>
+  </body>
+</html>

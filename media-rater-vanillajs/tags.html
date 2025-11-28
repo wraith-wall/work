@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Rater - Tags</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/modern-normalize.css" />
+    <link rel="stylesheet" href="css/styles.min.css" />
+  </head>
+  <body class="page-tags">
+    <header class="header">
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <h1 class="header__title">
+              <a href="main.html" class="header__title-link">Media Rater</a>
+            </h1>
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="rankings.html"
+              class="header__nav-link"
+              data-section="rankings"
+              >Rankings</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="stats.html" class="header__nav-link" data-section="stats"
+              >Stats</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="planned.html"
+              class="header__nav-link"
+              data-section="planned"
+              >Planned</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="reviewed.html"
+              class="header__nav-link"
+              data-section="reviews"
+              >Reviews</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="tags.html" class="header__nav-link" data-section="tags"
+              >Tags</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link" data-section="logout"
+              >Logout</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <aside class="sidebar sidebar--left">
+        <div class="user-profile">
+          <h2 class="user-profile__name">Dmitry</h2>
+          <div class="user-profile__stats">
+            <p class="user-profile__rated-count">
+              <span
+                class="user-profile__rated-number"
+                aria-label="Number of items rated"
+                >5</span
+              >
+              items rated
+            </p>
+            <button
+              class="user-profile__add-button"
+              aria-label="Add new media item"
+            >
+              <img
+                src="assets/add-circle.svg"
+                alt=""
+                aria-hidden="true"
+                class="user-profile__add-icon"
+              />
+            </button>
+          </div>
+        </div>
+        <nav class="category-nav">
+          <ul class="category-nav__list">
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="films">
+                Films:&nbsp;
+                <span class="category-nav__count" aria-label="Films count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="tv-shows">
+                TV Shows:&nbsp;
+                <span class="category-nav__count" aria-label="TV Shows count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="videogames">
+                Videogames:&nbsp;
+                <span class="category-nav__count" aria-label="Videogames count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="books">
+                Books:&nbsp;
+                <span class="category-nav__count" aria-label="Books count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="sports">
+                Sports Broadcasts:&nbsp;
+                <span
+                  class="category-nav__count"
+                  aria-label="Sports Broadcasts count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="albums">
+                Musical Albums:&nbsp;
+                <span
+                  class="category-nav__count"
+                  aria-label="Musical Albums count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="podcasts">
+                Podcasts:&nbsp;
+                <span class="category-nav__count" aria-label="Podcasts count"
+                  >0</span
+                >
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <section class="content">
+        <form class="filter-controls" aria-label="Filter tags">
+          <div class="filter-controls__dropdown">
+            <select
+              id="category-filter"
+              class="filter-controls__select"
+              aria-label="Filter by category"
+            >
+              <option value="" disabled selected>Filter by category</option>
+              <option value="films">Films</option>
+              <option value="tv-shows">TV Shows</option>
+              <option value="videogames">Videogames</option>
+              <option value="books">Books</option>
+              <option value="sports">Sports Broadcasts</option>
+              <option value="albums">Musical Albums</option>
+              <option value="podcasts">Podcasts</option>
+            </select>
+          </div>
+          <div class="filter-controls__search">
+            <input
+              type="search"
+              id="tag-search"
+              class="filter-controls__input"
+              placeholder="Search by tag"
+              aria-label="Search by tag"
+            />
+          </div>
+          <button
+            type="reset"
+            class="filter-controls__clear"
+            aria-label="Clear filters"
+          >
+            Clear
+          </button>
+        </form>
+        <div class="tag-menu">
+          <details class="tag-menu__item">
+            <summary class="tag-menu__title">
+              <span class="tag-menu__tag-name">Sci-Fi</span>
+              <span class="tag-menu__tag-count">(2)</span>
+            </summary>
+            <div class="tag-menu__content">
+              <div class="tag-menu__row">
+                <span class="tag-menu__rating">90/100</span>
+                <span class="tag-menu__media-title">Blade Runner</span>
+                <time class="tag-menu__date" datetime="2025-04-07"
+                  >2025-04-07</time
+                >
+                <div class="tag-menu__actions">
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Edit entity"
+                  >
+                    <img
+                      src="assets/pencil-icon.svg"
+                      alt="Edit"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Delete entity"
+                  >
+                    <img
+                      src="assets/close-square-line-icon.svg"
+                      alt="Delete"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                </div>
+              </div>
+              <div class="tag-menu__row">
+                <span class="tag-menu__rating">85/100</span>
+                <span class="tag-menu__media-title">Dune</span>
+                <time class="tag-menu__date" datetime="2025-04-06"
+                  >2025-04-06</time
+                >
+                <div class="tag-menu__actions">
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Edit entity"
+                  >
+                    <img
+                      src="assets/pencil-icon.svg"
+                      alt="Edit"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Delete entity"
+                  >
+                    <img
+                      src="assets/close-square-line-icon.svg"
+                      alt="Delete"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="tag-menu__item">
+            <summary class="tag-menu__title">
+              <span class="tag-menu__tag-name">Drama</span>
+              <span class="tag-menu__tag-count">(3)</span>
+            </summary>
+            <div class="tag-menu__content">
+              <div class="tag-menu__row">
+                <span class="tag-menu__rating">90/100</span>
+                <span class="tag-menu__media-title">A Beautiful Mind</span>
+                <time class="tag-menu__date" datetime="2025-04-05"
+                  >2025-04-05</time
+                >
+                <div class="tag-menu__actions">
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Edit entity"
+                  >
+                    <img
+                      src="assets/pencil-icon.svg"
+                      alt="Edit"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Delete entity"
+                  >
+                    <img
+                      src="assets/close-square-line-icon.svg"
+                      alt="Delete"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                </div>
+              </div>
+              <div class="tag-menu__row">
+                <span class="tag-menu__rating">95/100</span>
+                <span class="tag-menu__media-title">Breaking Bad</span>
+                <time class="tag-menu__date" datetime="2025-04-04"
+                  >2025-04-04</time
+                >
+                <div class="tag-menu__actions">
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Edit entity"
+                  >
+                    <img
+                      src="assets/pencil-icon.svg"
+                      alt="Edit"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Delete entity"
+                  >
+                    <img
+                      src="assets/close-square-line-icon.svg"
+                      alt="Delete"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                </div>
+              </div>
+              <div class="tag-menu__row">
+                <span class="tag-menu__rating">88/100</span>
+                <span class="tag-menu__media-title"
+                  >The Shawshank Redemption</span
+                >
+                <time class="tag-menu__date" datetime="2025-04-03"
+                  >2025-04-03</time
+                >
+                <div class="tag-menu__actions">
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Edit entity"
+                  >
+                    <img
+                      src="assets/pencil-icon.svg"
+                      alt="Edit"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                  <button
+                    class="tag-menu__action-button"
+                    aria-label="Delete entity"
+                  >
+                    <img
+                      src="assets/close-square-line-icon.svg"
+                      alt="Delete"
+                      class="tag-menu__action-icon entry__action-icon"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+      <aside class="sidebar sidebar--right">
+        <h2 class="sidebar__title">Popular Tags</h2>
+        <div class="popular-tags">
+          <ul class="popular-tags__list">
+            <li class="popular-tags__item">
+              <span class="popular-tags__name">Drama&nbsp;</span>
+              <span class="popular-tags__count">(3)</span>
+            </li>
+            <li class="popular-tags__item">
+              <span class="popular-tags__name">Sci-Fi&nbsp;</span>
+              <span class="popular-tags__count">(2)</span>
+            </li>
+            <li class="popular-tags__item">
+              <span class="popular-tags__name">Comedy&nbsp;</span>
+              <span class="popular-tags__count">(5)</span>
+            </li>
+            <li class="popular-tags__item">
+              <span class="popular-tags__name">Action&nbsp;</span>
+              <span class="popular-tags__count">(4)</span>
+            </li>
+            <li class="popular-tags__item">
+              <span class="popular-tags__name">Thriller&nbsp;</span>
+              <span class="popular-tags__count">(2)</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+    <footer class="footer">
+      <a href="#" class="footer__about" data-modal="about">About</a>
+      <p class="footer__copyright">© 2025 All rights reserved</p>
+      <ul class="footer__nav-list">
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" aria-label="settings"
+            >Settings</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" aria-label="feedback"
+            >Feedback</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" aria-label="support">Support</a>
+        </li>
+      </ul>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Rater - Planned</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/modern-normalize.css" />
+    <link rel="stylesheet" href="css/styles.min.css" />
+  </head>
+  <body class="page-planned">
+    <header class="header">
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <h1 class="header__title">
+              <a href="main.html" class="header__title-link">Media Rater</a>
+            </h1>
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="rankings.html"
+              class="header__nav-link"
+              data-section="rankings"
+              >Rankings</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="stats.html" class="header__nav-link" data-section="stats"
+              >Stats</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="planned.html"
+              class="header__nav-link"
+              data-section="planned"
+              >Planned</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="reviewed.html"
+              class="header__nav-link"
+              data-section="reviews"
+              >Reviews</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="tags.html" class="header__nav-link" data-section="tags"
+              >Tags</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link" data-section="logout"
+              >Logout</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <aside class="sidebar sidebar--left">
+        <div class="user-profile">
+          <h2 class="user-profile__name">Dmitry</h2>
+          <div class="user-profile__stats">
+            <button
+              class="user-profile__rated-count"
+              aria-label="Show all planned items"
+            >
+              <span
+                class="user-profile__rated-number"
+                aria-label="Number of items planned"
+                >0</span
+              >
+              &nbsp;items
+            </button>
+            <button
+              class="user-profile__add-button"
+              aria-label="Add new media item"
+            >
+              <img
+                src="assets/add-circle.svg"
+                alt=""
+                aria-hidden="true"
+                class="user-profile__add-icon"
+              />
+            </button>
+          </div>
+        </div>
+        <nav class="category-nav">
+          <ul class="category-nav__list">
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="films">
+                Films:&nbsp;
+                <span class="category-nav__count" aria-label="Films count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="tv-shows">
+                TV Shows:&nbsp;
+                <span class="category-nav__count" aria-label="TV Shows count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="videogames">
+                Videogames:&nbsp;
+                <span class="category-nav__count" aria-label="Videogames count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="books">
+                Books:&nbsp;
+                <span class="category-nav__count" aria-label="Books count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="sports">
+                Sports Broadcasts:&nbsp;
+                <span
+                  class="category-nav__count"
+                  aria-label="Sports Broadcasts count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="albums">
+                Musical Albums:&nbsp;
+                <span
+                  class="category-nav__count"
+                  aria-label="Musical Albums count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="podcasts">
+                Podcasts:&nbsp;
+                <span class="category-nav__count" aria-label="Podcasts count"
+                  >0</span
+                >
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <section class="content">
+        <form class="search-form" aria-label="Search media by title">
+          <div class="search-form__group">
+            <input
+              type="search"
+              id="search-title"
+              class="search-form__input"
+              placeholder="Search by title"
+              aria-label="Search by title"
+            />
+          </div>
+        </form>
+        <div class="entries"></div>
+      </section>
+      <aside class="sidebar sidebar--right">
+        <h2 class="sidebar__title">Oldest Added</h2>
+        <nav class="oldest-added-nav">
+          <ul class="oldest-added-nav__list"></ul>
+        </nav>
+      </aside>
+    </main>
+    <footer class="footer">
+      <a href="#" class="footer__about" data-modal="about">About</a>
+      <p class="footer__copyright">© 2025 All rights reserved</p>
+      <ul class="footer__nav-list">
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" data-modal="settings"
+            >Settings</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" data-modal="feedback"
+            >Feedback</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" data-modal="support">Support</a>
+        </li>
+      </ul>
+    </footer>
+    <script src="script-planned.js"></script>
+  </body>
+</html>

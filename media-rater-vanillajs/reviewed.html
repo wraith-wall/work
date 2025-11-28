@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Rater - Reviews</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/modern-normalize.css" />
+    <link rel="stylesheet" href="css/styles.min.css" />
+  </head>
+  <body class="page-reviews">
+    <header class="header">
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <h1 class="header__title">
+              <a href="main.html" class="header__title-link">Media Rater</a>
+            </h1>
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="rankings.html"
+              class="header__nav-link"
+              data-section="rankings"
+              >Rankings</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="stats.html" class="header__nav-link" data-section="stats"
+              >Stats</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="planned.html"
+              class="header__nav-link"
+              data-section="planned"
+              >Planned</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="reviewed.html"
+              class="header__nav-link"
+              data-section="reviews"
+              >Reviews</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="tags.html" class="header__nav-link" data-section="tags"
+              >Tags</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link" data-section="logout"
+              >Logout</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <aside class="sidebar sidebar--left">
+        <div class="user-profile">
+          <h2 class="user-profile__name">Dmitry</h2>
+          <div class="user-profile__stats">
+            <p class="user-profile__rated-count">
+              <span
+                class="user-profile__rated-number"
+                aria-label="Number of items rated"
+                >0</span
+              >
+              &nbsp;items
+            </p>
+            <button
+              class="user-profile__add-button"
+              aria-label="Add new media item"
+            >
+              <img
+                src="assets/add-circle.svg"
+                alt=""
+                aria-hidden="true"
+                class="user-profile__add-icon"
+              />
+            </button>
+          </div>
+        </div>
+        <nav class="category-nav">
+          <ul class="category-nav__list">
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="films">
+                Films:&nbsp;
+                <span class="category-nav__count" aria-label="Films count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="tv-shows">
+                TV Shows:&nbsp;
+                <span class="category-nav__count" aria-label="TV Shows count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="videogames">
+                Videogames:&nbsp;
+                <span class="category-nav__count" aria-label="Videogames count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="books">
+                Books:&nbsp;
+                <span class="category-nav__count" aria-label="Books count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="sports">
+                Sports Broadcasts:&nbsp;
+                <span
+                  class="category-nav__count"
+                  aria-label="Sports Broadcasts count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="albums">
+                Musical Albums:&nbsp;
+                <span
+                  class="category-nav__count"
+                  aria-label="Musical Albums count"
+                  >0</span
+                >
+              </button>
+            </li>
+            <li class="category-nav__item">
+              <button class="category-nav__button" data-category="podcasts">
+                Podcasts:&nbsp;
+                <span class="category-nav__count" aria-label="Podcasts count"
+                  >0</span
+                >
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <section class="content">
+        <form class="search-form" aria-label="Search media by title">
+          <div class="search-form__group">
+            <input
+              type="search"
+              id="search-title"
+              class="search-form__input"
+              placeholder="Search by title"
+              aria-label="Search by title"
+            />
+          </div>
+        </form>
+        <div class="reviews">
+          <article class="review">
+            <div class="review__actions">
+              <button class="review__action-button" aria-label="Edit review">
+                <img
+                  src="assets/pencil-icon.svg"
+                  alt="Edit"
+                  class="review__action-icon entry__action-icon"
+                />
+              </button>
+              <button class="review__action-button" aria-label="Delete review">
+                <img
+                  src="assets/close-square-line-icon.svg"
+                  alt="Delete"
+                  class="review__action-icon entry__action-icon"
+                />
+              </button>
+            </div>
+            <h3 class="review__title">
+              <span class="review__title-text">A Beautiful Mind</span> -
+              <span class="review__rating">90</span>
+            </h3>
+            <p class="review__text">
+              An inspiring and emotional journey through the life of John Nash.
+              The storytelling is exceptional, with strong performances and a
+              gripping narrative. Highly recommend for fans of biographical
+              dramas. An inspiring and emotional journey through the life of
+              John Nash. The storytelling is exceptional, with strong
+              performances and a gripping narrative. Highly recommend for fans
+              of biographical dramas. An inspiring and emotional journey through
+              the life of John Nash. The storytelling is exceptional, with
+              strong performances and a gripping narrative. Highly recommend for
+              fans of biographical dramas. An inspiring and emotional journey
+              through the life of John Nash. The storytelling is exceptional,
+              with strong performances and a gripping narrative. Highly
+              recommend for fans of biographical dramas.
+            </p>
+          </article>
+          <article class="review">
+            <div class="review__actions">
+              <button class="review__action-button" aria-label="Edit review">
+                <img
+                  src="assets/pencil-icon.svg"
+                  alt="Edit"
+                  class="review__action-icon entry__action-icon"
+                />
+              </button>
+              <button class="review__action-button" aria-label="Delete review">
+                <img
+                  src="assets/close-square-line-icon.svg"
+                  alt="Delete"
+                  class="review__action-icon entry__action-icon"
+                />
+              </button>
+            </div>
+            <h3 class="review__title">
+              <span class="review__title-text">Breaking Bad</span> -
+              <span class="review__rating">85</span>
+            </h3>
+            <p class="review__text">
+              A masterpiece of television. The character development and pacing
+              are flawless, keeping you hooked from start to finish. The themes
+              of morality and consequence are explored brilliantly.
+            </p>
+          </article>
+        </div>
+      </section>
+      <aside class="sidebar sidebar--right">
+        <h2 class="sidebar__title">Review Word Cloud</h2>
+        <div class="word-cloud">
+          <ul class="word-cloud__list">
+            <li class="word-cloud__item">
+              <span class="word-cloud__word">amazing&nbsp;</span>
+              <span class="word-cloud__count">(99)</span>
+            </li>
+            <li class="word-cloud__item">
+              <span class="word-cloud__word">awful&nbsp;</span>
+              <span class="word-cloud__count">(999)</span>
+            </li>
+            <li class="word-cloud__item">
+              <span class="word-cloud__word">great&nbsp;</span>
+              <span class="word-cloud__count">(1010)</span>
+            </li>
+            <li class="word-cloud__item">
+              <span class="word-cloud__word">inspiring&nbsp;</span>
+              <span class="word-cloud__count">(250)</span>
+            </li>
+            <li class="word-cloud__item">
+              <span class="word-cloud__word">gripping&nbsp;</span>
+              <span class="word-cloud__count">(150)</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+    <footer class="footer">
+      <a href="#" class="footer__about" data-modal="about">About</a>
+      <p class="footer__copyright">© 2025 All rights reserved</p>
+      <ul class="footer__nav-list">
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" aria-label="settings"
+            >Settings</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" aria-label="feedback"
+            >Feedback</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" aria-label="support">Support</a>
+        </li>
+      </ul>
+    </footer>
+    <script src="script-reviewed.js"></script>
+  </body>
+</html>

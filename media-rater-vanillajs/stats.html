@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Rater - Stats</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/modern-normalize.css" />
+    <link rel="stylesheet" href="css/styles.min.css" />
+  </head>
+  <body class="page-stats">
+    <header class="header">
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <h1 class="header__title">
+              <a href="main.html" class="header__title-link">Media Rater</a>
+            </h1>
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="rankings.html"
+              class="header__nav-link"
+              data-section="rankings"
+              >Rankings</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="stats.html" class="header__nav-link" data-section="stats"
+              >Stats</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="planned.html"
+              class="header__nav-link"
+              data-section="planned"
+              >Planned</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a
+              href="reviewed.html"
+              class="header__nav-link"
+              data-section="reviews"
+              >Reviews</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="tags.html" class="header__nav-link" data-section="tags"
+              >Tags</a
+            >
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link" data-section="logout"
+              >Logout</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <section class="content">
+        <div class="stats-header">
+          <div class="stats-dropdown">
+            <select
+              id="stats-category"
+              class="stats-dropdown__select"
+              aria-label="Select stats category"
+            >
+              <option value="general" selected>General Stats</option>
+              <option value="films">Films</option>
+              <option value="tv-shows">TV Shows</option>
+              <option value="videogames">Videogames</option>
+              <option value="books">Books</option>
+              <option value="sports">Sports Broadcasts</option>
+              <option value="albums">Musical Albums</option>
+              <option value="podcasts">Podcasts</option>
+            </select>
+          </div>
+        </div>
+        <div class="pie-charts">
+          <div class="pie-chart">
+            <span class="pie-chart__label">Category distribution added</span>
+            <div class="pie-chart__circle"></div>
+          </div>
+          <div class="pie-chart">
+            <span class="pie-chart__label">Rated vs Unrated</span>
+            <div class="pie-chart__circle"></div>
+          </div>
+          <div class="pie-chart">
+            <span class="pie-chart__label">Planned vs Consumed</span>
+            <div class="pie-chart__circle"></div>
+          </div>
+          <div class="pie-chart">
+            <span class="pie-chart__label">Reviewed vs Unreviewed</span>
+            <div class="pie-chart__circle"></div>
+          </div>
+          <div class="pie-chart">
+            <span class="pie-chart__label">Year added</span>
+            <div class="pie-chart__circle"></div>
+          </div>
+          <div class="pie-chart">
+            <span class="pie-chart__label">Added by month this year</span>
+            <div class="pie-chart__circle"></div>
+          </div>
+          <div class="pie-chart">
+            <span class="pie-chart__label">Tags usage</span>
+            <div class="pie-chart__circle"></div>
+          </div>
+          <div class="pie-chart">
+            <span class="pie-chart__label">Category distribution consumed</span>
+            <div class="pie-chart__circle"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <a href="#" class="footer__about" data-modal="about">About</a>
+      <p class="footer__copyright">© 2025 All rights reserved</p>
+      <ul class="footer__nav-list">
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" data-modal="settings"
+            >Settings</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" data-modal="feedback"
+            >Feedback</a
+          >
+        </li>
+        <li class="footer__nav-item">
+          <a href="#" class="footer__nav-link" data-modal="support">Support</a>
+        </li>
+      </ul>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
